@@ -28,3 +28,11 @@ a{color:var(--accent);text-underline-offset:.2em}a:focus-visible,button:focus-vi
 
 @media(max-width:350px){main{padding-inline:12px}.page-header h1{font-size:1.12rem}.page-header a{font-size:.73rem}}
 @media(max-width:315px){.card-copy .phrase{white-space:normal}}
+
+/* Keep the three HUD downloads together before moving beside the screenshot. */
+@media(max-width:830px){.card--hud{grid-template-columns:1fr;gap:16px}}
+@media(max-width:460px){
+  .card--hud .downloads{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr) minmax(0,1fr);gap:.35rem}
+  .card--hud .downloads a{padding:.35rem .2rem;text-align:center;font-size:clamp(.72rem,3.1vw,.84rem)}
+  .card--hud .downloads a span{display:block}
+}
