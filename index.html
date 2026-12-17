@@ -3,21 +3,36 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="StatusHUDとうち勘定のダウンロードページ。">
-<title>アプリのダウンロード | Gakuto Mizobe</title>
-<link rel="stylesheet" href="site.css">
+<title>配布アプリ一覧 | Gakuto Mizobe</title>
+<link rel="stylesheet" href="https://profile.gmizo.net/assets/css/theme.css">
+<link rel="stylesheet" href="site.css?v=20261217e">
+<script src="preview.js" defer></script>
 </head>
 <body><main>
-<header><nav aria-label="関連ページ"><a href="https://profile.gmizo.net/">溝部 楽人のプロフィール</a></nav><h1>アプリのダウンロード</h1><p>作業や暮らしに使える自作アプリを配布しています。</p></header>
+<header class="page-header"><h1>配布アプリ一覧</h1><a href="https://profile.gmizo.net/">制作者プロフィールサイト</a></header>
 <div class="grid">
-<article class="card" aria-labelledby="hud"><p class="meta">デスクトップアプリ · v1.0.0</p><h2 id="hud">StatusHUD</h2><p>別のウィンドウに移らず、画面の端でタスクを確認・追加・完了できます。</p>
+<article class="card" aria-labelledby="hud"><div class="card-copy"><h2 id="hud">StatusHUD</h2><p><span class="phrase">アプリを切り替えず、</span><wbr><span class="phrase">画面の端でタスクを管理できます。</span></p>
 <ul class="downloads">
-<li><a href="https://raw.githubusercontent.com/klmn4117/status-hud-releases/refs/tags/v1.0.0-windows/StatusHUD-v1.0.0-windows-x64.zip">Windows（x64）ZIP</a></li>
-<li><a href="https://raw.githubusercontent.com/klmn4117/status-hud-releases/refs/tags/v1.0.0-macos/StatusHUD-v1.0.0-macos-arm64.zip">Mac（Apple Silicon）ZIP</a></li>
-<li><a href="https://raw.githubusercontent.com/klmn4117/status-hud-releases/refs/tags/v1.0.0-macos/StatusHUD-v1.0.0-macos-x64.zip">Mac（Intel）ZIP</a></li>
-</ul><p><a href="https://github.com/klmn4117/status-hud-releases/releases/tag/v1.0.0">起動手順・リリースノート</a></p>
-<small>Windows版は未署名、Mac版はAppleの公証を受けていません。初回起動時に警告が出る場合があります。</small></article>
-<article class="card" aria-labelledby="homecon"><p class="meta">ローカルWebアプリ · v1.0.0</p><h2 id="homecon">うち勘定（HomEcon）</h2><p>レシート画像を端末内で読み取り、支出や立替を記録できる家計簿アプリです。</p>
-<ul class="downloads"><li><a href="https://github.com/klmn4117/HomEcon/archive/refs/tags/v1.0.0.zip">ソースZIP</a></li><li><a href="https://github.com/klmn4117/HomEcon/blob/v1.0.0/README.md#セットアップ">セットアップ手順（Windows x64・Mac Apple Silicon）</a></li></ul>
-<p><a href="https://github.com/klmn4117/HomEcon/releases/tag/v1.0.0">リリースノート</a></p><small>インストーラーではありません。セットアップ後、ご自身のPCで実行します。</small></article>
-</div><footer>ファイルはGitHubからダウンロードされます。</footer>
-</main></body></html>
+<li><a href="https://raw.githubusercontent.com/klmn4117/status-hud-releases/refs/tags/v1.0.0-windows/StatusHUD-v1.0.0-windows-x64.zip">Windows x64</a></li>
+<li><a href="https://raw.githubusercontent.com/klmn4117/status-hud-releases/refs/tags/v1.0.0-macos/StatusHUD-v1.0.0-macos-arm64.zip">Mac Apple Silicon</a></li>
+<li><a href="https://raw.githubusercontent.com/klmn4117/status-hud-releases/refs/tags/v1.0.0-macos/StatusHUD-v1.0.0-macos-x64.zip">Mac Intel</a></li></ul>
+<div class="help-links"><a href="https://github.com/klmn4117/status-hud-releases/releases/tag/v1.0.0">起動手順・リリースノート</a></div>
+<small><span class="phrase">Windows版は未署名、</span><wbr><span class="phrase">Mac版は未公証です。</span><wbr><span class="phrase">初回は警告が出る場合があります。</span></small></div>
+<figure class="demo demo--hud"><a class="preview" href="assets/statushud-demo.webp" aria-label="StatusHUDのデモ画像を拡大"><img src="assets/statushud-demo.webp" alt="StatusHUDの完了済み一覧にサンプルタスクが表示された画面" width="494" height="108"><span class="zoom-label" aria-hidden="true">拡大</span></a></figure></article>
+<article class="card" aria-labelledby="homecon"><div class="card-copy"><h2 id="homecon"><span class="phrase">うち勘定</span><wbr><span class="app-alias">（HomEcon）</span></h2><p><span class="phrase">支出や立替を記録できる共有家計簿。</span><wbr><span class="phrase">レシートは端末内で読み取ります。</span></p>
+<ul class="downloads"><li><a href="https://github.com/klmn4117/HomEcon/archive/refs/tags/v1.0.0.zip">ソースZIPをダウンロード</a></li></ul>
+<div class="help-links"><a href="https://github.com/klmn4117/HomEcon/blob/v1.0.0/README.md#セットアップ">セットアップ手順</a>
+<a href="https://github.com/klmn4117/HomEcon/releases/tag/v1.0.0">リリースノート</a></div>
+<small><span class="platforms"><span class="phrase">Windows x64</span> / <span class="phrase">Mac Apple Silicon</span></span><span class="phrase">ZIPを展開し、</span><wbr><span class="phrase">手順に沿って設定してください。</span></small></div>
+<figure class="demo"><a class="preview" href="assets/homecon-demo.webp" aria-label="うち勘定のデモ画像を拡大"><img src="assets/homecon-demo.webp" alt="うち勘定にサンプルの家計簿データが表示されたデモ画面" width="1200" height="750"><span class="zoom-label" aria-hidden="true">拡大</span></a></figure></article>
+</div>
+    <p class="source-note">配布元：GitHub</p>
+    <footer>
+      &copy; 2026 Gakuto Mizobe
+    </footer>
+</main>
+<dialog id="image-preview" aria-label="デモ画像の拡大表示">
+  <button type="button" class="preview-close" aria-label="拡大表示を閉じる" autofocus>×</button>
+  <img alt="">
+</dialog>
+</body></html>
