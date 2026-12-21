@@ -15,8 +15,12 @@ a{color:var(--accent);text-underline-offset:.2em}a:focus-visible,button:focus-vi
 .preview img{display:block;width:100%;height:auto;max-height:330px;object-fit:contain}
 .zoom-label{position:absolute;right:6px;bottom:6px;padding:1px 8px;background:var(--bg);color:var(--text);border-radius:4px;font-size:.74rem}
 .downloads{list-style:none;padding:0;margin:.9rem 0 .55rem;display:flex;flex-wrap:wrap;gap:.4rem}
-.downloads li{margin:0}.downloads a{display:block;padding:.4rem .58rem;border:1px solid var(--accent);border-radius:7px;font-size:.84rem;font-weight:650;line-height:1.4;text-decoration:none;white-space:nowrap}
-.card--homecon .downloads a{display:inline-flex;align-items:center;justify-content:center;min-block-size:2.75rem;padding:.55rem .95rem}
+.downloads li{margin:0}.downloads a{display:grid;grid-template-rows:1fr auto;align-items:center;gap:.25rem;min-height:100%;padding:.58rem .58rem;text-align:center;border:1px solid var(--accent);border-radius:7px;font-size:.84rem;font-weight:650;line-height:1.4;text-decoration:none;white-space:nowrap}
+.download-heading{white-space:normal;line-height:1.35;text-wrap:balance}
+.download-platform,.download-version,.download-action{white-space:nowrap}
+.download-version{font-size:.9em;font-weight:500}
+.download-action{font-weight:650}
+.card--homecon .downloads a{min-block-size:2.75rem;padding:.65rem .95rem}
 .downloads a:hover,.downloads a:focus-visible{background:var(--accent);color:var(--bg)}
 .help-links{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:.84rem}
 .help-links a{white-space:nowrap}.source-note{margin-top:12px;text-align:right;color:var(--muted);font-size:.78rem}
@@ -32,16 +36,18 @@ a{color:var(--accent);text-underline-offset:.2em}a:focus-visible,button:focus-vi
 
 /* Keep the three HUD downloads together before moving beside the screenshot. */
 @media(max-width:830px){.card--hud{grid-template-columns:1fr;gap:16px}}
+.card--hud .downloads{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr) minmax(0,1fr)}
 @media(max-width:460px){
-  .card--hud .downloads{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr) minmax(0,1fr);gap:.35rem}
-  .card--hud .downloads a{padding:.35rem .2rem;text-align:center;font-size:clamp(.72rem,3.1vw,.84rem)}
-  .card--hud .downloads a span{display:block}
+  .card--hud .downloads{gap:.35rem}
+  .card--hud .downloads a{padding:.5rem .2rem;text-align:center;font-size:clamp(.72rem,3.1vw,.84rem)}
+  .card--hud .download-platform{white-space:normal}
+  .card--hud .download-platform > span{display:inline-block;white-space:nowrap}
 }
 
 /* Keep both seIME downloads on the same row on narrow screens. */
 .demo--seime{align-self:center}
 @media(max-width:830px){.card--seime{grid-template-columns:1fr;gap:16px}}
 .card--seime .downloads{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:26rem}
-.card--seime .downloads a{padding:.4rem .2rem;text-align:center;font-size:clamp(.72rem,3.2vw,.84rem)}
-.card--seime .downloads a span{display:block}
+.card--seime .downloads a{padding:.55rem .2rem;text-align:center;font-size:clamp(.72rem,3.2vw,.84rem)}
+
 @media(max-width:520px){.card--seime small .phrase{white-space:normal}}
