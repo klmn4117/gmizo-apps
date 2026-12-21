@@ -17,10 +17,9 @@ a{color:var(--accent);text-underline-offset:.2em}a:focus-visible,button:focus-vi
 .downloads{list-style:none;padding:0;margin:.9rem 0 .55rem;display:flex;flex-wrap:wrap;gap:.4rem}
 .downloads li{margin:0}.downloads a{display:grid;grid-template-rows:1fr auto;align-items:center;gap:.25rem;min-height:100%;padding:.58rem .58rem;text-align:center;border:1px solid var(--accent);border-radius:7px;font-size:.84rem;font-weight:650;line-height:1.4;text-decoration:none;white-space:nowrap}
 .download-heading{white-space:normal;line-height:1.35;text-wrap:balance}
-.download-platform,.download-version,.download-action{white-space:nowrap}
-.download-version{font-size:.9em;font-weight:500}
+.download-platform,.download-action{white-space:nowrap}
 .download-action{font-weight:650}
-.card--homecon .downloads a{min-block-size:2.75rem;padding:.65rem .95rem}
+.card--homecon .downloads a{display:flex;justify-content:center;min-block-size:2.75rem;padding:.65rem .95rem}
 .downloads a:hover,.downloads a:focus-visible{background:var(--accent);color:var(--bg)}
 .help-links{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:.84rem}
 .help-links a{white-space:nowrap}.source-note{margin-top:12px;text-align:right;color:var(--muted);font-size:.78rem}
